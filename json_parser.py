@@ -100,11 +100,11 @@ def compare_annotations(annotations_1, annotations_2):
 
     return shared_annotations, unique_annotations_1, unique_annotations_2
 
-    # Test GO comparison
-shared_gos, unique_gos_1, unique_gos_2 = compare_annotations(
-    genome_1["GO"], genome_2["GO"]
+    # Test AMR comparison
+shared_amrs, unique_amrs_1, unique_amrs_2 = compare_annotations(
+    genome_1["AMR"], genome_2["AMR"]
 )
 
-print("Shared GO terms:", len(shared_gos))
-print("Genome 1 unique GO terms:", len(unique_gos_1))
-print("Genome 2 unique GO terms:", len(unique_gos_2))
+print("Shared AMR identifiers:", len(shared_amrs))
+print("Genome 1 unique AMR identifiers:", len(unique_amrs_1))
+print("Genome 2 unique AMR identifiers:", len(unique_amrs_2))
